@@ -1,4 +1,32 @@
-# Prof. Robo 🤖 - Voice AI Assistant
+# GenAI Learning Journey 🚀
+
+My 6-Day journey building AI projects with Python + Groq API.
+
+---
+
+## 👩‍🏫 Project 1: AI Teacher Bot - Day 2
+
+**File:** `teacher.py` 
+**Status:** ✅ Completed
+
+An AI teacher that answers any student question like a real subject expert. This was my first GenAI project.
+
+### ✨ Features:
+- 📚 **Subject Expert**: Answers questions from Math, Science, History, Coding, etc.
+- ⚡ **Fast & Smart**: Uses Groq Llama 3.1 8B model for quick, accurate answers
+- 🔐 **Secure by Design**: API key protected using `.env` + `.gitignore`. Key never leaks to GitHub
+- 💬 **Simple Terminal UI**: Just run the file, ask questions, get answers instantly
+
+### 🛠️ Tech Stack:
+Python, Groq API, python-dotenv
+
+### ▶️ How to Run:
+1. Install requirements:
+2. Create `.env` file in same folder and add:
+3. Run the bot:
+4. Ask: "Explain photosynthesis" or "What is Python?
+
+ # Prof. Robo 🤖 - Voice AI Assistant
 
 > Built in 6 Days as part of my GenAI Learning Journey
 
