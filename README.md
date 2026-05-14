@@ -26,7 +26,7 @@ Python, Groq API, python-dotenv
 3. Run the bot:
 4. Ask: "Explain photosynthesis" or "What is Python?
 
- # Prof. Robo 🤖 - Voice AI Assistant
+ #  Project 2: Prof. Robo 🤖 - Voice AI Assistant - Day 6
 
 > Built in 6 Days as part of my GenAI Learning Journey
 
